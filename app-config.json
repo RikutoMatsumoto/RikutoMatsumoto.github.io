@@ -3,9 +3,10 @@
     "6804359702": { "name": "Focus Puppy", "min_version": "1.2.1" },
     "6803563490": { "name": "Hushabye", "min_version": "1.1.0" },
     "6804343830": { "name": "Hushpaw", "min_version": "1.1.0" },
-    "6836337557": { "name": "パパ、なんとかして！", "min_version": "1.1.0" },
+    "6836337557": { "name": "パパ、なんとかして！", "min_version": "1.1.0", "hint_ads": { "hint1": 1, "hint": 1 } },
     "6820597924": { "name": "こさじ帳", "min_version": "1.0.0" },
-    "6825216780": { "name": "しーっ！赤ちゃん寝てます", "min_version": "1.2.0",
+    "6839010226": { "name": "脱出ゲーム どようびのほいくえん", "ads": { "hint_ads": { "hint1": 1, "hint2": 1, "answer": 1 } } },
+    "6825216780": { "name": "しーっ！赤ちゃん寝てます", "min_version": "1.2.0", "hint_ads": { "hint": 1, "continue": 1 },
       "events": { "xmas": { "start": "2026-12-01T00:00:00+09:00", "end": "2026-12-25T23:59:59+09:00" } } }
   },
   "promo": {
