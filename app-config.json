@@ -51,6 +51,19 @@
         }
       }
     },
+    "6845282314": {
+      "name": "脱出ゲーム 月夜の灯台",
+      "min_version": "1.0.0",
+      "hint_open_without_ad": false,
+      "ads": {
+        "hint_ads": {
+          "free_until": 0,
+          "hint1": 1,
+          "hint2": 1,
+          "answer": 1
+        }
+      }
+    },
     "6825216780": {
       "name": "しーっ！赤ちゃん寝てます",
       "min_version": "1.2.0",
