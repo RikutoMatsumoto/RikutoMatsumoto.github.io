@@ -166,21 +166,30 @@
         "id": "6839244722",
         "kind": "game",
         "genre": {
-          "ja": "間違い探し"
+          "ja": "間違い探し",
+          "en": "Spot the Difference"
         },
         "name": {
-          "ja": "間違い探し ほっこりイラスト"
+          "ja": "間違い探し ほっこりイラスト",
+          "en": "Spot the Difference: Cozy Art"
         },
         "tagline": {
-          "ja": "やさしい手描きの絵で、のんびり違いさがし"
+          "ja": "やさしい手描きの絵で、のんびり違いさがし",
+          "en": "Relax and find the differences in gentle hand-drawn art"
         },
         "new_until": "2027-01-20"
       },
       {
         "id": "6803563490",
         "kind": "life",
-        "name": "Hushabye",
-        "tagline": "寝かしつけに、やさしい音",
+        "name": {
+          "ja": "Hushabye",
+          "en": "Hushabye"
+        },
+        "tagline": {
+          "ja": "寝かしつけに、やさしい音",
+          "en": "Gentle sounds to help your baby sleep"
+        },
         "top_in": [
           "6836337557"
         ]
@@ -188,8 +197,14 @@
       {
         "id": "6804343830",
         "kind": "life",
-        "name": "Hushpaw",
-        "tagline": "おるすばんのわんこに、やさしい音",
+        "name": {
+          "ja": "Hushpaw",
+          "en": "Hushpaw"
+        },
+        "tagline": {
+          "ja": "おるすばんのわんこに、やさしい音",
+          "en": "Calming sounds for your dog home alone"
+        },
         "top_in": [
           "6836337557"
         ]
@@ -197,14 +212,26 @@
       {
         "id": "6820597924",
         "kind": "life",
-        "name": "こさじ帳",
-        "tagline": "離乳食の記録と冷凍ストック"
+        "name": {
+          "ja": "こさじ帳",
+          "en": "Kosaji Baby Food Log"
+        },
+        "tagline": {
+          "ja": "離乳食の記録と冷凍ストック",
+          "en": "Track baby food and freezer stock"
+        }
       },
       {
         "id": "6804359702",
         "kind": "life",
-        "name": "Focus Puppy",
-        "tagline": "子犬といっしょに集中タイマー",
+        "name": {
+          "ja": "Focus Puppy",
+          "en": "Focus Puppy"
+        },
+        "tagline": {
+          "ja": "子犬といっしょに集中タイマー",
+          "en": "A focus timer with a puppy friend"
+        },
         "top_in": [
           "6836337557"
         ]
