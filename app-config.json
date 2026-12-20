@@ -148,6 +148,39 @@
         "jp_only": true
       },
       {
+        "id": "6845282314",
+        "kind": "game",
+        "genre": {
+          "ja": "脱出ゲーム",
+          "en": "Escape Room"
+        },
+        "name": {
+          "ja": "月夜の灯台",
+          "en": "Moonlit Lighthouse"
+        },
+        "tagline": {
+          "ja": "ねこと灯をともす 本格謎解きアドベンチャー",
+          "en": "Cozy Cat Point & Click Game"
+        },
+        "lead": {
+          "ja": "嵐のあと、灯が消えた岬の灯台。留守番のねこといっしょに謎を解いて、もう一度灯をともそう",
+          "en": "A storm put out the lighthouse lamp. Solve puzzles with a cat to relight it."
+        },
+        "points": {
+          "ja": [
+            "文字のない絵の謎解き",
+            "ランタンで暗がりを照らす",
+            "ヒントは3段階"
+          ],
+          "en": [
+            "Wordless picture puzzles",
+            "Light up dark corners with a lantern",
+            "3-step hints"
+          ]
+        },
+        "new_until": "2027-01-31"
+      },
+      {
         "id": "6839010226",
         "kind": "game",
         "genre": {
