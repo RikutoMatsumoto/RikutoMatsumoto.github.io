@@ -152,19 +152,43 @@
         "kind": "game",
         "genre": {
           "ja": "脱出ゲーム",
-          "en": "Escape Room"
+          "en": "Escape Room",
+          "es": "Escape room",
+          "de": "Escape-Spiel",
+          "fr": "Escape game",
+          "zh-Hant": "密室逃脫",
+          "ko": "방탈출",
+          "pt": "Jogo de fuga"
         },
         "name": {
           "ja": "月夜の灯台",
-          "en": "Moonlit Lighthouse"
+          "en": "Moonlit Lighthouse",
+          "es": "Faro bajo la luna: Escape Room",
+          "de": "Mondlicht-Leuchtturm: Escape",
+          "fr": "Escape: Phare au clair de lune",
+          "zh-Hant": "月夜燈塔：密室逃脫解謎",
+          "ko": "달밤의 등대: 방탈출 게임",
+          "pt": "Farol ao Luar: Jogo de Fuga"
         },
         "tagline": {
           "ja": "ねこと灯をともす 本格謎解きアドベンチャー",
-          "en": "Cozy Cat Point & Click Game"
+          "en": "Cozy Cat Point & Click Game",
+          "es": "Gato, puzles y point & click",
+          "de": "Gemütliches Katzen-Rätselspiel",
+          "fr": "Point&click cosy avec un chat",
+          "zh-Hant": "和貓咪一起探索的療癒點擊冒險",
+          "ko": "고양이와 함께하는 포인트 앤 클릭",
+          "pt": "Point & Click fofo com gatinho"
         },
         "lead": {
           "ja": "嵐のあと、灯が消えた岬の灯台。留守番のねこといっしょに謎を解いて、もう一度灯をともそう",
-          "en": "A storm put out the lighthouse lamp. Solve puzzles with a cat to relight it."
+          "en": "A storm put out the lighthouse lamp. Solve puzzles with a cat to relight it.",
+          "es": "Una tormenta apagó la luz del faro. Resuelve puzles con un gato para encenderla.",
+          "de": "Ein Sturm löschte das Licht. Löse mit einer Katze Rätsel und zünde es neu an.",
+          "fr": "Une tempête a éteint le phare. Résous des énigmes avec un chat pour le rallumer.",
+          "zh-Hant": "暴風雨熄滅了燈塔的燈。和貓咪一起解謎，再次點亮它。",
+          "ko": "폭풍에 등대의 불이 꺼졌어요. 고양이와 함께 수수께끼를 풀어 다시 불을 밝혀요.",
+          "pt": "Uma tempestade apagou o farol. Resolva enigmas com um gato e acenda-o de novo."
         },
         "points": {
           "ja": [
@@ -176,6 +200,36 @@
             "Wordless picture puzzles",
             "Light up dark corners with a lantern",
             "3-step hints"
+          ],
+          "es": [
+            "Puzles con dibujos, sin texto",
+            "Ilumina rincones oscuros con un farol",
+            "Pistas en 3 niveles"
+          ],
+          "de": [
+            "Bilderrätsel ganz ohne Text",
+            "Dunkle Ecken mit der Laterne erhellen",
+            "Hilfen in 3 Stufen"
+          ],
+          "fr": [
+            "Énigmes en images, sans texte",
+            "Éclaire les recoins avec une lanterne",
+            "Indices en 3 étapes"
+          ],
+          "zh-Hant": [
+            "沒有文字的圖畫解謎",
+            "用提燈照亮黑暗角落",
+            "三階段提示"
+          ],
+          "ko": [
+            "글자 없는 그림 퍼즐",
+            "랜턴으로 어두운 곳을 밝혀요",
+            "3단계 힌트"
+          ],
+          "pt": [
+            "Enigmas de imagens, sem texto",
+            "Ilumine cantos escuros com a lanterna",
+            "Dicas em 3 etapas"
           ]
         },
         "new_until": "2027-01-31"
@@ -233,15 +287,33 @@
         "kind": "game",
         "genre": {
           "ja": "間違い探し",
-          "en": "Spot the Difference"
+          "en": "Spot the Difference",
+          "es": "Diferencias",
+          "de": "Unterschiede",
+          "fr": "Différences",
+          "zh-Hant": "找不同",
+          "ko": "틀린그림찾기",
+          "pt": "Diferenças"
         },
         "name": {
           "ja": "間違い探し ほっこりイラスト",
-          "en": "Spot the Difference: Cozy Art"
+          "en": "Spot the Difference: Cozy Art",
+          "es": "Diferencias: Dibujos Tiernos",
+          "de": "Unterschiede: Niedliche Bilder",
+          "fr": "Différences : Dessins Mignons",
+          "zh-Hant": "找不同：療癒手繪插畫",
+          "ko": "틀린그림찾기: 포근한 손그림",
+          "pt": "Diferenças: Desenhos Fofos"
         },
         "tagline": {
           "ja": "やさしい手描きの絵で、のんびり違いさがし",
-          "en": "Relax and find the differences in gentle hand-drawn art"
+          "en": "Relax and find the differences in gentle hand-drawn art",
+          "es": "Encuentra las diferencias sin prisa en dibujos a mano",
+          "de": "Unterschiede entspannt finden, in sanften Handzeichnungen",
+          "fr": "Trouve les différences tranquillement, en dessins à la main",
+          "zh-Hant": "在溫柔的手繪插畫中，悠閒地找不同",
+          "ko": "포근한 손그림에서 여유롭게 다른 그림 찾기",
+          "pt": "Encontre as diferenças com calma em desenhos feitos à mão"
         },
         "new_until": "2027-01-20"
       },
@@ -250,11 +322,23 @@
         "kind": "life",
         "name": {
           "ja": "Hushabye",
-          "en": "Hushabye"
+          "en": "Hushabye",
+          "es": "Hushabye",
+          "de": "Hushabye",
+          "fr": "Hushabye",
+          "zh-Hant": "Hushabye",
+          "ko": "Hushabye",
+          "pt": "Hushabye"
         },
         "tagline": {
           "ja": "寝かしつけに、やさしい音",
-          "en": "Gentle sounds to help your baby sleep"
+          "en": "Gentle sounds to help your baby sleep",
+          "es": "Sonidos suaves para que tu bebé duerma",
+          "de": "Sanfte Klänge für den Babyschlaf",
+          "fr": "Des sons doux pour endormir bébé",
+          "zh-Hant": "輕柔聲音，陪寶寶安睡",
+          "ko": "아기가 잠들도록 돕는 부드러운 소리",
+          "pt": "Sons suaves para o bebê dormir"
         },
         "top_in": [
           "6836337557"
@@ -265,11 +349,23 @@
         "kind": "life",
         "name": {
           "ja": "Hushpaw",
-          "en": "Hushpaw"
+          "en": "Hushpaw",
+          "es": "Hushpaw",
+          "de": "Hushpaw",
+          "fr": "Hushpaw",
+          "zh-Hant": "Hushpaw",
+          "ko": "Hushpaw",
+          "pt": "Hushpaw"
         },
         "tagline": {
           "ja": "おるすばんのわんこに、やさしい音",
-          "en": "Calming sounds for your dog home alone"
+          "en": "Calming sounds for your dog home alone",
+          "es": "Sonidos relajantes para tu perro solo en casa",
+          "de": "Beruhigende Klänge für Hunde allein zu Hause",
+          "fr": "Des sons apaisants pour votre chien seul à la maison",
+          "zh-Hant": "陪伴獨自在家的狗狗，舒緩安心",
+          "ko": "집에 혼자 있는 강아지를 위한 편안한 소리",
+          "pt": "Sons calmantes para o cachorro sozinho em casa"
         },
         "top_in": [
           "6836337557"
@@ -280,11 +376,23 @@
         "kind": "life",
         "name": {
           "ja": "こさじ帳",
-          "en": "Kosaji Baby Food Log"
+          "en": "Kosaji Baby Food Log",
+          "es": "Kosaji Baby Food Log",
+          "de": "Kosaji Baby Food Log",
+          "fr": "Kosaji Baby Food Log",
+          "zh-Hant": "Kosaji Baby Food Log",
+          "ko": "Kosaji Baby Food Log",
+          "pt": "Kosaji Baby Food Log"
         },
         "tagline": {
           "ja": "離乳食の記録と冷凍ストック",
-          "en": "Track baby food and freezer stock"
+          "en": "Track baby food and freezer stock",
+          "es": "Registra la comida del bebé y el stock del congelador",
+          "de": "Beikost und Gefriervorrat im Blick",
+          "fr": "Suivez les repas de bébé et le stock du congélateur",
+          "zh-Hant": "記錄寶寶副食品與冷凍庫存",
+          "ko": "이유식 기록과 냉동 재고 관리",
+          "pt": "Registre a papinha e o estoque do freezer"
         }
       },
       {
@@ -292,11 +400,23 @@
         "kind": "life",
         "name": {
           "ja": "Focus Puppy",
-          "en": "Focus Puppy"
+          "en": "Focus Puppy",
+          "es": "Focus Puppy",
+          "de": "Focus Puppy",
+          "fr": "Focus Puppy",
+          "zh-Hant": "Focus Puppy",
+          "ko": "Focus Puppy",
+          "pt": "Focus Puppy"
         },
         "tagline": {
           "ja": "子犬といっしょに集中タイマー",
-          "en": "A focus timer with a puppy friend"
+          "en": "A focus timer with a puppy friend",
+          "es": "Un temporizador de enfoque con un cachorro amigo",
+          "de": "Ein Fokus-Timer mit Welpenfreund",
+          "fr": "Un minuteur de concentration avec un chiot",
+          "zh-Hant": "有小狗陪伴的專注計時器",
+          "ko": "강아지 친구와 함께하는 집중 타이머",
+          "pt": "Um timer de foco com um cachorrinho amigo"
         },
         "top_in": [
           "6836337557"
