@@ -321,14 +321,14 @@
         "id": "6803563490",
         "kind": "life",
         "name": {
-          "ja": "Hushabye",
-          "en": "Hushabye",
-          "es": "Hushabye",
-          "de": "Hushabye",
-          "fr": "Hushabye",
-          "zh-Hant": "Hushabye",
-          "ko": "Hushabye",
-          "pt": "Hushabye"
+          "ja": "Hushabye – 赤ちゃんの睡眠サウンド",
+          "en": "Hushabye – Baby Sleep Sounds",
+          "es": "Hushabye – Dormir al bebé",
+          "de": "Hushabye – Baby Einschlafhilfe",
+          "fr": "Hushabye – Sommeil de bébé",
+          "zh-Hant": "Hushabye – 寶寶哄睡聲音",
+          "ko": "Hushabye – 아기 수면 사운드",
+          "pt": "Hushabye – Sono do Bebê"
         },
         "tagline": {
           "ja": "寝かしつけに、やさしい音",
@@ -348,14 +348,14 @@
         "id": "6804343830",
         "kind": "life",
         "name": {
-          "ja": "Hushpaw",
-          "en": "Hushpaw",
-          "es": "Hushpaw",
-          "de": "Hushpaw",
-          "fr": "Hushpaw",
-          "zh-Hant": "Hushpaw",
-          "ko": "Hushpaw",
-          "pt": "Hushpaw"
+          "ja": "Hushpaw – 犬のリラックス音楽",
+          "en": "Hushpaw – Dog Calming Sounds",
+          "es": "Hushpaw – Música para perros",
+          "de": "Hushpaw – Musik für Hunde",
+          "fr": "Hushpaw – Musique pour chien",
+          "zh-Hant": "Hushpaw – 狗狗放鬆音樂",
+          "ko": "Hushpaw – 강아지 힐링 음악",
+          "pt": "Hushpaw – Música para Cachorro"
         },
         "tagline": {
           "ja": "おるすばんのわんこに、やさしい音",
@@ -399,14 +399,14 @@
         "id": "6804359702",
         "kind": "life",
         "name": {
-          "ja": "Focus Puppy",
-          "en": "Focus Puppy",
-          "es": "Focus Puppy",
-          "de": "Focus Puppy",
-          "fr": "Focus Puppy",
-          "zh-Hant": "Focus Puppy",
-          "ko": "Focus Puppy",
-          "pt": "Focus Puppy"
+          "ja": "Focus Puppy 集中・勉強タイマー",
+          "en": "Focus Puppy: Study Timer",
+          "es": "Focus Puppy: Temporizador",
+          "de": "Focus Puppy: Lern-Timer",
+          "fr": "Focus Puppy: Minuteur d'étude",
+          "zh-Hant": "Focus Puppy：專注學習計時器",
+          "ko": "Focus Puppy: 공부 집중 타이머",
+          "pt": "Focus Puppy: Timer de Estudo"
         },
         "tagline": {
           "ja": "子犬といっしょに集中タイマー",
