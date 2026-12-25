@@ -107,14 +107,23 @@
         },
         "interstitial_per_year": 0,
         "rewarded": {
-          "daily_total": 10,
+          "daily_total": 25,
           "per_kind": {
             "matchReview": 3,
             "obSnack": 2,
             "scoutVisit": 1,
             "opponentAnalysis": 2,
             "charm": 1,
-            "triggerTraining": 1
+            "triggerTraining": 1,
+            "chest12": 2,
+            "chest24": 1,
+            "weeklyGift": 1,
+            "pieceBonus": 2,
+            "staminaAd": 5,
+            "extraPractice": 1,
+            "practiceAgain": 1,
+            "missionDouble": 1,
+            "stampCard": 1
           }
         }
       }
